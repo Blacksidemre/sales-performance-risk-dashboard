@@ -1,5 +1,7 @@
 # Satış Performansı ve Risk Dashboardu
 
+[Excel dashboardu](sales_performance_risk_dashboard.xlsx) · [Yönetici raporu](sales_performance_risk_report.pdf) · [Portföy sayfası](https://blacksidemre.github.io/projects/satis-performansi-risk/)
+
 Aylık ciro, kârlılık, ürün, şehir ve personel performansını iki filtrelenebilir yönetici ekranında birleştiren Excel odaklı karar destek projesi.
 
 ![Satış performansı ve risk dashboardları](assets/dashboard-preview.png)
